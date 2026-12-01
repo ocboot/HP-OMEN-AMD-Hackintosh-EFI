@@ -1,0 +1,29 @@
+{
+  "repo": "HP-OMEN-AMD-Hackintosh-EFI",
+  "org": "ocboot",
+  "platform": "AMD",
+  "device_type": "Laptop",
+  "display_name": "HP OMEN AMD",
+  "description": "OpenCore 1.0.8 Hackintosh EFI configurations for HP OMEN AMD (1 models) — https://ocboot.com",
+  "topics": [
+    "hackintosh",
+    "opencore",
+    "opencore-efi",
+    "efi",
+    "macos",
+    "ocboot",
+    "laptop",
+    "amd",
+    "hp",
+    "omen"
+  ],
+  "models": [
+    {
+      "rel": "笔记本/AMD/HP/OMEN 暗影精灵/Laptop 15-en0xxx",
+      "slug": "hp-omen-laptop-15-en0xxx-efi",
+      "title_en": "HP OMEN 15-en0xxx Ryzen",
+      "folder": "HP-OMEN-15-en0xxx-Ryzen",
+      "version": "1.0.8"
+    }
+  ]
+}
