@@ -17,7 +17,7 @@
 
 ## Supported Models
 
-- **HP OMEN 15-en0xxx Ryzen** — [EFI Download](https://github.com/ocboot/HP-OMEN-AMD-Hackintosh-EFI/releases/download/latest/HP-OMEN-15-en0xxx-Ryzen-EFI.7z) · [Details](https://ocboot.com/hp-omen-laptop-15-en0xxx-efi/)
+- **HP OMEN 15-en0xxx Ryzen** — [EFI Download](https://github.com/ocboot/HP-OMEN-AMD-Hackintosh-EFI/releases/download/latest/HP-OMEN-15-en0xxx-Ryzen-EFI.7z) · [Details](https://ocboot.com/hp-omen-laptop-15-en0xxx-hackintosh-efi/)
 
 ## Installation Guide
 
